@@ -84,7 +84,7 @@ formulario.addEventListener("submit", function (event) {
     let valorEdad = Number(entradaEdad.value);
 
     let nombreValido = entradaNombre.value !== "";
-    let edadValida = valorEdad >= 14 && valorEdad <= 100;
+    let edadValida = valorEdad >= 18 && valorEdad <= 100;
 
     let modalidadValida = tipoModalidad.value !== "";
     let experienciaValida = tipoExperiencia.value !== "";
