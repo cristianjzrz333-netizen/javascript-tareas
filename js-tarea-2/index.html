@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculadora</title>
+    <link rel="stylesheet" href="style/style.css">
+</head>
+<body>
+    <h1>Bienvenidos a la Calculadora</h1>
+
+    <img class="imagen" id="imagen" src="img/operaciones.jpg" alt="Operaciones matemáticas" width="150" >
+    <br><br>
+    <label >Ingrese el primer número:
+        <input id="numero1" type="text" required pattern="[0-9]">
+    </label>
+    <br><br>
+    <label >Ingrese el segundo número:
+        <input id="numero2" type="text" required pattern="[0-9]">
+    </label>
+
+    <br><br>
+   <select name="operacion" id="operacion">
+    <option value="">Seleccione una opción</option>
+    <option value="suma">Suma</option>
+    <option value="resta">Resta</option>
+    <option value="multiplicacion">Multiplicación</option>
+    <option value="division">División</option>
+   </select>
+
+    <br><br>
+   <button id="calcular">Calcular operación</button>
+
+   <p id="resultado"></p>
+
+   <script src="js/app.js"></script>
+</body>
+</html>

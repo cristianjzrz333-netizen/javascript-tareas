@@ -1,0 +1,180 @@
+
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Mi página web - Cristian Jiménez</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style/style.css">
+</head>
+
+<body>
+
+    <header>
+        <nav>
+            <div class="logo">
+                <span>CM</span>
+            </div>
+
+            <ul>
+                <li><a href="#sobreMi">Sobre mí</a></li>
+                <li><a href="#juego">Juego</a></li>
+                <li><a href="#hobby">Hobbies</a></li>
+                <li><a href="#mensaje">Mensaje</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+
+        <!-- PRESENTACIÓN PERSONAL -->
+
+        <section class="container container__info" id="sobreMi">
+
+            <div class="info__texto">
+
+                <span class="subtitulo">¡Hola! Bienvenido a mi página</span>
+
+                <h1>Soy Cristian Camilo</h1>
+
+                <h2>Estudiante de Análisis y Desarrollo de Software</h2>
+
+                <p>Tengo 18 años y actualmente estudio Análisis y Desarrollo de Software en el SENA.
+                  Me considero una persona curiosa, responsable y apasionada por la tecnología. 
+                  Me gusta aprender cosas nuevas, enfrentar desafíos y descubrir cómo funcionan las cosas. 
+                  Mi interés por la programación me ha llevado a querer desarrollar mis habilidades y crecer
+                  profesionalmente en el mundo del software.
+                </p>
+
+            </div>
+
+
+        </section>
+
+
+        <!-- JUEGO DE ADIVINAR EL NÚMERO -->
+
+        <section class="container container__game">
+
+            <span class="subtitulo">Pon a prueba tu suerte</span>
+
+            <h2 id="juego">Adivina el número</h2>
+
+            <p>
+                Estoy pensando en un número entre 1 y 100.
+                ¿Serás capaz de descubrirlo?
+            </p>
+
+            <label for="numero">Escribe tu número:</label>
+
+            <input type="number" id="numero" placeholder="Ingresa un número del 1 al 100" min="1" max="100">
+
+            <button id="comprobar">Comprobar número</button>
+
+            <p id="resultado"></p>
+
+        </section>
+
+
+        <!-- SECCIÓN DE HOBBIES -->
+
+        <section class="container container__hobbys">
+
+            <span class="subtitulo">Lo que disfruto hacer</span>
+
+            <h2 id="hobby">Mis hobbies</h2>
+
+            <p>
+                Hay actividades que disfruto realizar en mi
+                tiempo libre. Selecciona una para conocer
+                un poco más sobre mis gustos.
+            </p>
+
+            <label for="tipoHobby">Selecciona un hobby:</label>
+
+            <select id="tipoHobby">
+                <option value="">Elige una opción</option>
+                <option value="programacion">Programación</option>
+                <option value="baloncesto">Baloncesto</option>
+                <option value="futbol">Fútbol</option>
+            </select>
+
+            <div class="hobby__imagen">
+                <img
+                    src="imgs/paisaje.jpg"
+                    id="imagen"
+                    alt="Imagen del hobby seleccionado"
+                >
+            </div>
+
+            <p id="descripcionHobby">
+                Selecciona una actividad para descubrirla.
+            </p>
+
+        </section>
+
+
+        <!-- BOTÓN DEL MENSAJE -->
+
+        <section class="container container__button">
+
+            <span class="subtitulo">Un último detalle</span>
+
+            <h2 id="mensaje">Un mensaje para ti</h2>
+
+            <p>
+                Haz clic en el botón para descubrir
+                un mensaje especial.
+            </p>
+
+            <button id="boton">Ver mensaje</button>
+
+        </section>
+
+    </main>
+
+
+    <!-- PIE DE PÁGINA -->
+
+    <footer>
+
+        <div class="footer__info">
+
+            <h3>Cristian Camilo</h3>
+            <p>
+                Aprendiendo, creando y construyendo
+                mi camino en el mundo de la tecnología.
+            </p>
+
+        </div>
+
+        <div class="footer__contacto">
+
+            <h3>Contacto</h3>
+            <p>Correo:
+                <a href="mailto:cristianjzrz333@gmail.com" target="_blank">
+                    cristianjzrz333@gmail.com
+                </a>
+            </p>
+
+        </div>
+
+        <div class="footer__final">
+            <p>© 2026 | Mi página personal</p>
+        </div>
+
+    </footer>
+
+
+    <script src="js/reto.js"></script>
+
+</body>
+</html>
